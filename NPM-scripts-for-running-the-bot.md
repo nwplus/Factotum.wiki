@@ -1,4 +1,3 @@
-### Scripts
 There are different scripts available to run the bot and do other functions.
 
 ## Running Scripts
