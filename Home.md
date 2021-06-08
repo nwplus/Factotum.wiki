@@ -8,6 +8,7 @@ Although we try to be as explicit as possible, there are a couple of requirement
 * have basic discord.js v2 knowledge (https://discord.js.org/#/docs/main/stable/general/welcome)
 * have basic discord.js commando knowledge (https://discord.js.org/#/docs/commando/master/general/welcome)
 * have basic node and npm knowledge
+* have basic git and GitHub knowledge (https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
 
 If you don't have such knowledge, we recommend you learn from youtube videos or reach out to the Factotum authors for help.
 
