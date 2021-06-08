@@ -1,4 +1,3 @@
-# The Permission Command
 The PermissionCommand class is a parent class most of our commands extend to get special role and channel permission functionality.  
 
 A command that extends the PermissionCommand class gets the following perks:
