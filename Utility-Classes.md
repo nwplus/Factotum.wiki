@@ -15,4 +15,4 @@ It has functions to:
 * parse roles to distribute stamps to discord members
 
 ***
-** It is part of the roadmap to change these classes from being utility classes to being full classes with logic to support the BotGuild class**
+**It is part of the roadmap to change these classes from being utility classes to being full classes with logic to support the BotGuild class**
