@@ -8,7 +8,7 @@ Classes are divided into three categories:
 The Wiki follows the folder structure!
 
 # Bot Category
-## Main Bot Object
+## BotGuild Object
 Because the bot needs to hold data for each guild(server) it is in, we created the [BotGuild Class](#) to hold all that data. This object is also a MongoDB object for persistence.
 
 This object is used a lot to get the bot settings for the specific server, it is passed to all commands that extend the PermissionCommand.
