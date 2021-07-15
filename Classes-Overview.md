@@ -52,3 +52,5 @@ Room object represents a Discord Category. However, it has more advanced feature
 The Room class is used throughout our codebase, most notably, with our activities.
 ## Advanced Discord Prompts
 We also use a package that was originally part of this codebase but was then extracted to be used by other developers, you can learn more about this package and its features [here](https://www.npmjs.com/package/advanced-discord.js-prompts).
+
+This package is the second-best way of communicating with users. It allows you to prompt users for different things like text, numbers, roles, users, etc. It is very customizable but simple and elegant.
