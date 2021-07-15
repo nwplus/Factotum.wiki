@@ -30,11 +30,15 @@ The [TeamFormation Class](#) holds Team Formation feature logic and data.
 ### Team Roulette
 The [Team Class](#) holds Team information and logic used for the TeamRoulette command.
 
-## Activities
-### [Activity Class](#)
-### [Cave Class](#)
-### [Coffee Chats Class](#)
-### [Workshop Class](#)
+## [Activities](#)
+Activities are a special and more advanced kind of bot functionality, thus its own section in this wiki and the codebase.
+
+Users can create straightforward activities with the Activity class, however, the other more specific activities have more advance and unique features.
+Having said that, all specific activities like Cave and Coffee Chats extend the Activity class and thus contain the basic building blocks and features.
+
+Because all the activities extend the Activity class, certain functions need to be overwritten and certain design decisions must be followed!
+
+More information about activities can be found on their own wiki page!
 
 ***
 
