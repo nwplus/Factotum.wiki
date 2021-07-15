@@ -39,13 +39,16 @@ Having said that, all specific activities like Cave and Coffee Chats extend the 
 Because all the activities extend the Activity class, certain functions need to be overwritten and certain design decisions must be followed!
 
 More information about activities can be found on their own wiki page!
-
 ***
-
 # UI
-## Console
-### Console
-### Feature
-## Room
-### Room
-The [Room Class](#)
+## [Console](#)
+Consoles are the most common way of interacting with users, especially when the user can respond at any time and there are multiple options for the user to choose from.
+
+The console represents a Discord Message, with a Discord Embed and a ReactionCollector, users interact with the console by reacting to the message.
+
+## [Room](#)
+Room object represents a Discord Category. However, it has more advanced features than a regular Discord Category. For example, a Room can have safe channels the bot is not allowed to remove, it can also add and remove view permissions to different users and groups. 
+
+The Room class is used throughout our codebase, most notably, with our activities.
+## Advanced Discord Prompts
+We also use a package that was originally part of this codebase but was then extracted to be used by other developers, you can learn more about this package and its features [here](https://www.npmjs.com/package/advanced-discord.js-prompts).
