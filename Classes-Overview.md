@@ -7,6 +7,8 @@ Classes are divided into three categories:
 
 The Wiki follows the folder structure!
 
+We also use a Prompt Package developed by Maggie and JP that was previously part of this codebase but was extracted to be used by other developers.
+
 # Bot Category
 ## BotGuild Object
 Because the bot needs to hold data for each guild(server) it is in, we created the [BotGuild Class](#) to hold all that data. This object is also a MongoDB object for persistence.
