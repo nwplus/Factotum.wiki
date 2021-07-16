@@ -9,6 +9,8 @@ The Wiki follows the folder structure!
 
 We also use a Prompt Package developed by Maggie and JP that was previously part of this codebase but was extracted to be used by other developers.
 
+You can find more information on all of our classes in our [website](https://nwplus.github.io/Factotum/index.html).
+
 # Bot Category
 ## BotGuild Object
 Because the bot needs to hold data for each guild(server) it is in, we created the [BotGuild Class](https://nwplus.github.io/Factotum/BotGuild.html) to hold all that data. This object is also a MongoDB object for persistence.
