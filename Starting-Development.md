@@ -7,3 +7,4 @@
 
 # Other topics you should eventually understand
 ## [[The Emoji Problem]]
+## [[Commands Overview]]
