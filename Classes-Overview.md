@@ -34,7 +34,7 @@ The [TeamFormation Class](https://nwplus.github.io/Factotum/TeamFormation.html) 
 ### Team Roulette
 The [Team Class](https://nwplus.github.io/Factotum/Team.html) holds Team information and logic used for the TeamRoulette command.
 
-## [Activities](#)
+## [Activities](https://github.com/nwplus/Factotum/wiki/Activities)
 Activities are a special and more advanced kind of bot functionality, thus its own section in this wiki and the codebase.
 
 Users can create straightforward activities with the Activity class, however, the other more specific activities have more advance and unique features.
