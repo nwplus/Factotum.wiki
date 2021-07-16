@@ -22,4 +22,4 @@ Some important pages you will use a lot while developing the bot:
 * [Discord.js Docs](https://discord.js.org/#/docs/main/stable/general/welcome)
 * [Discord.js Commando Docs](https://discord.js.org/#/docs/commando/master/general/welcome)
 
-To start developing with us, head over to [[Seting up a development environment]].
+To start developing with us, head over to [[_Seting up a development environment]].
