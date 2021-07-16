@@ -11,7 +11,7 @@ We also use a Prompt Package developed by Maggie and JP that was previously part
 
 # Bot Category
 ## BotGuild Object
-Because the bot needs to hold data for each guild(server) it is in, we created the [BotGuild Class](#) to hold all that data. This object is also a MongoDB object for persistence.
+Because the bot needs to hold data for each guild(server) it is in, we created the [BotGuild Class](https://nwplus.github.io/Factotum/BotGuild.html) to hold all that data. This object is also a MongoDB object for persistence.
 
 This object is used a lot to get the bot settings for the specific server, it is passed to all commands that extend the PermissionCommand.
 This object is also easily recovered from MongoDB if you have the guild ID.
