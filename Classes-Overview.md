@@ -61,4 +61,4 @@ This package is the second-best way of communicating with users. It allows you t
 
 # Miscellaneous Classes
 ## The Permission Command
-A useful command to lock command behind permissions or channels. Learn more [here]()
+A useful command to lock command behind permissions or channels. Learn more [here](https://github.com/nwplus/Factotum/wiki/_The-Permission-Command)
