@@ -18,19 +18,19 @@ This object is also easily recovered from MongoDB if you have the guild ID.
 
 ## Features
 ### Ticket System
-The ticket system has the [TicketManager Class](#) and the [Ticket Class](#). Ticket objects can only live inside TicketManager objects.
+The ticket system has the [TicketManager Class](https://nwplus.github.io/Factotum/TicketManager.html) and the [Ticket Class](https://nwplus.github.io/Factotum/Ticket.html). Ticket objects can only live inside TicketManager objects.
 
 ### Verification
-The [Verification Class](#) is currently a utility class that only holds verification logic. This is planned to change!
+The [Verification Class](https://nwplus.github.io/Factotum/Verification.html) is currently a utility class that only holds verification logic. This is planned to change!
 
 ### Stamps
-The [StampManager Class](#) is currently a utility class that only holds stamp logic. This is planned to change!
+The [StampManager Class](https://nwplus.github.io/Factotum/StampsManager.html) is currently a utility class that only holds stamp logic. This is planned to change!
 
 ### Team Formation
-The [TeamFormation Class](#) holds Team Formation feature logic and data.
+The [TeamFormation Class](https://nwplus.github.io/Factotum/TeamFormation.html) holds Team Formation feature logic and data.
 
 ### Team Roulette
-The [Team Class](#) holds Team information and logic used for the TeamRoulette command.
+The [Team Class](https://nwplus.github.io/Factotum/Team.html) holds Team information and logic used for the TeamRoulette command.
 
 ## [Activities](#)
 Activities are a special and more advanced kind of bot functionality, thus its own section in this wiki and the codebase.
@@ -43,12 +43,12 @@ Because all the activities extend the Activity class, certain functions need to 
 More information about activities can be found on their own wiki page!
 ***
 # UI
-## [Console](#)
+## [Console](https://github.com/nwplus/Factotum/wiki/The-Console-and-Feature-Classes)
 Consoles are the most common way of interacting with users, especially when the user can respond at any time and there are multiple options for the user to choose from.
 
 The console represents a Discord Message, with a Discord Embed and a ReactionCollector, users interact with the console by reacting to the message.
 
-## [Room](#)
+## [Room](https://github.com/nwplus/Factotum/wiki/The-Room-Class)
 Room object represents a Discord Category. However, it has more advanced features than a regular Discord Category. For example, a Room can have safe channels the bot is not allowed to remove, it can also add and remove view permissions to different users and groups. 
 
 The Room class is used throughout our codebase, most notably, with our activities.
