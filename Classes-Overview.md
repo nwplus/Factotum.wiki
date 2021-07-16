@@ -45,12 +45,12 @@ Because all the activities extend the Activity class, certain functions need to 
 More information about activities can be found on their own wiki page!
 ***
 # UI
-## [Console](https://github.com/nwplus/Factotum/wiki/The-Console-and-Feature-Classes)
+## [Console](https://github.com/nwplus/Factotum/wiki/_The-Console-and-Feature-Classes)
 Consoles are the most common way of interacting with users, especially when the user can respond at any time and there are multiple options for the user to choose from.
 
 The console represents a Discord Message, with a Discord Embed and a ReactionCollector, users interact with the console by reacting to the message.
 
-## [Room](https://github.com/nwplus/Factotum/wiki/The-Room-Class)
+## [Room](https://github.com/nwplus/Factotum/wiki/_The-Room-Class)
 Room object represents a Discord Category. However, it has more advanced features than a regular Discord Category. For example, a Room can have safe channels the bot is not allowed to remove, it can also add and remove view permissions to different users and groups. 
 
 The Room class is used throughout our codebase, most notably, with our activities.
